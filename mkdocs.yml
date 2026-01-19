@@ -18,6 +18,7 @@ nav:
     - Probe Actor: probe_actor.md
     - Refusal Actor: refusal_classifier_plugins.md
     - Agent Spec: http_spec.md
+    - CerberusRT Concept: cerberusrt.md
   - Setup:
     - Installation: installation.md
     - Getting Started: getting_started.md
